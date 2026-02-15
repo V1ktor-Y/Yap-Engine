@@ -1,0 +1,18 @@
+{
+    "name": "com.viktory.yapengine.editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:078c4f05991357331a3eb6220f35090d"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

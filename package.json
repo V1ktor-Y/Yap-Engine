@@ -1,6 +1,6 @@
 {
     "name": "com.viktory.dialoguesystem",
-    "displayName": "Dialogue System",
+    "displayName": "Yap Engine",
     "version": "1.0.0",
     "description": "A simple dialogue system with a custom editor window. It works by saving and loading the dialogue via json.",
     "dependencies": {
